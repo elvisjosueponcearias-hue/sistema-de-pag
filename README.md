@@ -63,4 +63,5 @@ namespace SistemaDePagos
         }
     }
 }
+
 <img width="991" height="396" alt="image" src="https://github.com/user-attachments/assets/d5818833-b25f-4975-b851-c290f6fc9f04" />
